@@ -44,4 +44,4 @@ the program reports that the analysis is incomplete.
 
 Python, SymPy, NumPy, and Matplotlib.
 
-Developed as a learning projectz.
+Developed as a learning project.
